@@ -1,4 +1,10 @@
-This tutorial is compatible with matrixanalyser.py from the [7ab75e5](https://github.com/0mp/io-touchpad/pull/31/commits/7ab75e56dce3cd2aeb36b42996d0c00cc44d1818) commit.
+### Note:
+_This tutorial is compatible with matrixanalyser.py from the [7ab75e5](https://github.com/0mp/io-touchpad/pull/31/commits/7ab75e56dce3cd2aeb36b42996d0c00cc44d1818) commit._
+
+---
+
+Walkthrough
+---
 
 1. Follow those instructions:
 
