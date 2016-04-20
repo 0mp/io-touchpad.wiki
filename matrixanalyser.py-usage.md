@@ -36,5 +36,5 @@ Walkthrough
 
         ./matrixanalyser.py
 
-7. Your picture will be save to `tools/matrixanalyser/figures`.
+7. Your picture will be saved to `tools/matrixanalyser/figures`.
  
