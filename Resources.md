@@ -6,7 +6,7 @@
 
 ## Python
 
-### Documentation
+### Writing Documention
 
 * [Example Google Style Python Docstrings.](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html)
 
