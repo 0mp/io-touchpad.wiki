@@ -6,7 +6,7 @@ _This tutorial is compatible with matrixanalyser.py from the [7ab75e5](https://g
 Walkthrough
 ---
 
-1. Follow those instructions:
+1. Run the following commands:
 
         git pull
         git checkout matrix-analysis
