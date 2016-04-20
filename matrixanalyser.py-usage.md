@@ -12,7 +12,7 @@ Walkthrough
         git checkout matrix-analysis
         make
         cd tools/matrixanalyser
-        ./manage setup
+        ./manage.sh setup
         cd ../..
         sudo ./app.py
     
@@ -25,6 +25,8 @@ Walkthrough
 4. Get your touchpad's minimal and maximal x and y axis values using `evtest`.
 
         sudo evtest
+
+ Add them to the `tools/matrixanalyser/matrixanalyser.py`.
 
 5. Download `matplotlib`
 
