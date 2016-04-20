@@ -1,6 +1,6 @@
 ## Git
 
-* [Different workflows](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow/)
+* [Different workflows.](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow/)
 * [How to squash local commits before pushing to the origin?](http://stackoverflow.com/a/5190323/4694621)
 * [A model Git commit message by Tim Pope.](http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html)
 
