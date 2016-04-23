@@ -14,5 +14,6 @@
  
 ## `src/touchpadlib`
 
-- Implemented automatic detection of that the touchpad parameters can take on values range from. The interface for this functionality was added to the `src/touchpadlib.h`. The interface in Python was implemented in the `app/touchpadlib/touchpadlib.py` file. It is used by the `app/tools/matrixanalyser.py`. 
+- Implemented automatic detection of that the touchpad parameters.  
+The interface for this functionality was added to the `src/touchpadlib.h`. The interface in Python was implemented in the `app/touchpadlib/touchpadlib.py` file. It is used by the `app/tools/matrixanalyser.py`. 
 
