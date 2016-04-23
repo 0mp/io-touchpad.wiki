@@ -18,3 +18,7 @@
 ### ctypes
 
 * [Dereferencing a pointer to a C structure.](https://tentacles666.wordpress.com/2012/01/21/python-ctypes-dereferencing-a-pointer-to-a-c/) 
+
+### Hacks
+
+* [Instance monkey-patching in Python.](https://filippo.io/instance-monkey-patching-in-python/)
