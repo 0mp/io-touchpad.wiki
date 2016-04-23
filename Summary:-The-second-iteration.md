@@ -10,7 +10,7 @@
 
 ## `app`
 
-- The executor module launches gedit.
+- The executor module launches `x-www-browser` which is a default web browser on the user's system.
  
 ## `src/touchpadlib`
 
