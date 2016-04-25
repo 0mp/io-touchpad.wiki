@@ -1,13 +1,17 @@
 # Overall
 
-* Tested on Debian based distributions.
+* `app.py` was tested on Debian based distributions.
+* We configured [Landscape](https://landscape.io/github/0mp/io-touchpad) and [Travis CI](https://travis-ci.org/0mp/io-touchpad).
+* We created a tool (`app/tools/matrixanalyser.py`) to visual the density of events being recorded by the touchpad. 
 
 # Components
 
 ## `app/app.py`
 
 * The app can launch programs.  
-The executor module launches `x-www-browser` which is a default web browser on the user's system.
+
+ The executor module launches `x-www-browser` which is a default web browser on the user's system.
+
 * The app can recognize symbols drawn on the touchpad. 
 
  ###**SECTION MISSING** @michał, @piotr
@@ -21,14 +25,10 @@ The executor module launches `x-www-browser` which is a default web browser on t
 * The user is able to draw their own symbols and teach them to the app.  
 
  They just have to start the app with the `-l SIZE` and draw the symbol SIZE many times. Then they are able to use the symbol simply running `sudo ./app`.
-
-## `app/tools/matrixanalyser.py`
- 
-* Created a tool to visual the density of events being recorded by a touchpad.
  
 ## `src/touchpadlib.h`
 
-* Implemented automatic detection of that the touchpad parameters.  
+* Implementation of the automatic detection of that the touchpad parameters.  
 
  The interface for this functionality was added to the `src/touchpadlib.h`. The interface in Python was implemented in the `app/touchpadlib/touchpadlib.py` file. It is used by the `app/tools/matrixanalyser.py`. 
 
