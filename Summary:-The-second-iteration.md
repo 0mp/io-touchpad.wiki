@@ -56,6 +56,15 @@ if the drawn symbol might be one of the defined symbols.
 * For learning and similarity measuring we use `scikit-learn` library,
   specifically the nearest neighbour methods.
 
+## `app/classifier/featureextractor.py`
+
+* normalizes symbol
+
+* enables to compare it with taught symbols from learning
+
+* extracts features, by first taking the necessary parameters from set
+  of points and then drawing its own standarized set
+
 ## `Tests`
 
 Tests were added to all important functionalities:
