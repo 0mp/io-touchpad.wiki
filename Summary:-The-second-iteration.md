@@ -37,3 +37,11 @@
 * Automatic detection of the touchpad device.  
 
  The user is no longer prompted to choose the touchpad device for the list of all available devices in the `/dev/input`.
+
+## Tests were added to all important functionality
+
+* Test for learning and classifying for module classifier
+* Test for all calculation done in module featureextractor
+* Test for connecting and loading touchpadlib
+* Test for signalcollection
+* Test for touchpadsignal structure and its functionality
