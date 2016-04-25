@@ -64,7 +64,7 @@ if the drawn symbol might be one of the defined symbols.
 
 - Firstly, the program extracts from a given set of points values of interest, which are center of mass and length of the line, and "colors" of points which determine if the point assummed to be drawn or if it is artificially drawn point to signalize raise of a finger.
 
-- After that program creates new set of points, which are equidistant and scaled properly with point 0,0 in the center of mass and with constant max/min value difference.
+- After that program creates new set of points, which are equidistant and scaled properly with point 0,0 in the center of mass and with constant max/min coordinate value difference.
 
 - In the end it calculates other necessary features from new set of point, for now it calculates angles beetwen every line and x axis, and creates new list of points. 
 
