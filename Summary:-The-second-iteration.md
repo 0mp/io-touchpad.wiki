@@ -18,7 +18,9 @@
 
  The symbols must be either hardcoded or previously taught by the user during a learning session.  
 
-* We added the _K_ letter as the hardcoded symbol for both 32-bit and 64-bit architectures.  
+* One hardcoded symbol was added and is recognised by the app.
+
+ The _K_ letter as the hardcoded symbol for both 32-bit and 64-bit architectures.  
 
  The user has to start the app with either `--system 32` or `--system 64` arguments to start the app with the hardcoded symbol.
 
