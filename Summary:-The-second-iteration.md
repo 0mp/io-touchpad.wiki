@@ -42,7 +42,7 @@
 
 * Learning mode. 
  
- In that case, the tool waits for user to draw the symbol the given number of times. Then ir undertakes a learning session. 
+ In that case, the tool waits for user to draw the symbol the given number of times. Then it undertakes a learning session. 
 
 * Classifying mode. 
 
