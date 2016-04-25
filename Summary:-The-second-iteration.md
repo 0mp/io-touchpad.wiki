@@ -14,8 +14,6 @@
 
 * The app can recognize symbols drawn on the touchpad. 
 
- ###&#x1F534; **SECTION MISSING** @michał, @piotr
-
  The symbols must be either hardcoded or previously taught by the user during a learning session.  
 
 * One hardcoded symbol was added and is recognised by the app.
