@@ -68,7 +68,7 @@ if the drawn symbol might be one of the defined symbols.
 
 - In the end it calculates other necessary features from new set of point, for now it calculates angles beetwen every line and x axis, and creates new list of points. 
 
- Feature list for machine learning algorithm is joint list of coordinates angles and colors. 
+ Feature list for machine learning algorithm is joint list of coordinates, angles and colors. 
 
 ## `Tests`
 
