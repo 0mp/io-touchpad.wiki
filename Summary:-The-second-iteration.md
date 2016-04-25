@@ -58,12 +58,17 @@ if the drawn symbol might be one of the defined symbols.
 
 ## `app/classifier/featureextractor.py`
 
-* normalizes symbol
+* Normalizing symbol.
 
-* enables to compare it with taught symbols from learning
+ Changes the format in which set of points is saved, so that it could be easily compared with other symbols and determine how they are similar, it is done in 3 steps:
 
-* extracts features, by first taking the necessary parameters from set
-  of points and then drawing its own standarized set
+- firstly, the program extracts from a given set of points values of interest, which are center of mass and length of the line, and "colors" of points which determine if the point assummed to be drawn or if it is artificially drawn point to signalize raise of a finger
+
+- after that program creates new set of points, which are equidistant and scaled properly with point 0,0 in the center of mass and with constant max/min value difference
+
+- in the end it calculates other necessary features from new set of point, for now it calculates angles beetwen every line and x axis, and creates new list of points. 
+
+ Feature list for machine learning algorithm is joint list of coordinates angles and colors 
 
 ## `Tests`
 
