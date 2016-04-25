@@ -15,7 +15,7 @@
 
 #### Landscape
 
-* [Repository with their Landscape documentation.](https://github.com/landscapeio/landscape-docs)
+* [Repository their Landscape documentation.](https://github.com/landscapeio/landscape-docs)
 
 ## Python
 
