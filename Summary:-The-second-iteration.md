@@ -36,29 +36,32 @@
 
  The user is no longer prompted to choose the touchpad device for the list of all available devices in the `/dev/input`.
 
-## 'app/classifier/classifier.py'
+## `app/classifier/classifier.py`
 
-* Implementation of tool for learning and classifying drawn symbols. 
+* This is a tool for learning and classifying drawn symbols. 
 
-* Tool can be used in the learning mode. In that case, t waits for user to
-  draw given number of symbol versions, and then runs the learning. 
+* Learning mode. 
+ 
+ In that case, the tool waits for user to draw the symbol the given number of times. Then ir undertakes a learning session. 
 
-* Tool can be used in the classifying-mode. In this case, it gives 
-  a possibility to compare the symbol drawn by user with the learned symbol.
+* Classifying mode. 
+
+ In this case, it compares the drawn symbol to the defined symbols. It returns the probability which indicats
+if the drawn symbol might be one of the defined symbols.
 
 * For now, there is only the possibility of comparing to exactly one symbol.
-  It can be both hard-coded letter "k" (running app with -s) 
-  and the user-made own symbol that can be provided in the learning mode.  
+  It can be either a hardcoded letter "k" (while running app with the `-s` argument) 
+  or the user-defined symbol which can be provided in the learning mode.  
 
-* For learning and similarity measuring we use scikit-learn library,
+* For learning and similarity measuring we use `scikit-learn` library,
   specifically the nearest neighbour methods.
 
 ## `Tests`
 
-Tests  were added to all important functionality
+Tests were added to all important functionalities:
 
-* Test for learning and classifying for module classifier
-* Test for all calculation done in module featureextractor
-* Test for connecting and loading touchpadlib
-* Test for signalcollection
-* Test for touchpadsignal structure and its functionality
+* Test for learning and classifying for the classifier module.
+* Test for all calculation done in the featureextractor module.
+* Test for connecting and loading of the touchpadlib module.
+* Test for the signalcollection module.
+* Test for touchpadsignal structure and its functionalities.
