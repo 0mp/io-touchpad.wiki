@@ -6,8 +6,10 @@
 
 ## `app/app.py`
 
-* The executor module launches `x-www-browser` which is a default web browser on the user's system.
-* We added the _K_ letter as the hardcoded symbol for both 32-bit and 64-bit architectures. The user has to start the app with either `--system 32` or `--system 64` arguments to start the app with the hardcoded symbol.
+* The app can launch programs.  
+The executor module launches `x-www-browser` which is a default web browser on the user's system.
+* We added the _K_ letter as the hardcoded symbol for both 32-bit and 64-bit architectures.  
+The user has to start the app with either `--system 32` or `--system 64` arguments to start the app with the hardcoded symbol.
 * The user is able to draw their own symbols and teach them to the app. They just have to start the app with the `-l SIZE` and draw the symbol SIZE many times. Then they are able to use the symbol simply running `sudo ./app`.
 
 ## `app/tools/matrixanalyser.py`
@@ -16,8 +18,9 @@
  
 ## `src/touchpadlib.h`
 
-- Implemented automatic detection of that the touchpad parameters.  
+* Implemented automatic detection of that the touchpad parameters.  
 The interface for this functionality was added to the `src/touchpadlib.h`. The interface in Python was implemented in the `app/touchpadlib/touchpadlib.py` file. It is used by the `app/tools/matrixanalyser.py`. 
 
-- Automatic detection of the touchpad device. The user is no longer prompted to choose the touchpad device for the list of all available devices in the `/dev/input`.
+* Automatic detection of the touchpad device.  
+The user is no longer prompted to choose the touchpad device for the list of all available devices in the `/dev/input`.
 
