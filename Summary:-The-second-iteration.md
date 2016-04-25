@@ -49,9 +49,9 @@
  In this case, it compares the drawn symbol to the defined symbols. It returns the probability which indicats
 if the drawn symbol might be one of the defined symbols.
 
-* For now, there is only the possibility of comparing to exactly one symbol.
-  It can be either a hardcoded letter "k" (while running app with the `-s` argument) 
-  or the user-defined symbol which can be provided in the learning mode.  
+* For now, there is only the possibility of comparing to exactly one symbol.  
+  
+ It can be either a hardcoded letter "k" (while running app with the `-s` argument) or the user-defined symbol which can be provided in the learning mode.  
 
 * For learning and similarity measuring we use `scikit-learn` library,
   specifically the nearest neighbour methods.
