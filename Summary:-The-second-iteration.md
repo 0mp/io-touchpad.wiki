@@ -1,16 +1,18 @@
 # Overall
 
-- Tested on Debian based distributions.
+* Tested on Debian based distributions.
 
 # Components
 
 ## `app/app.py`
 
-- The executor module launches `x-www-browser` which is a default web browser on the user's system.
+* The executor module launches `x-www-browser` which is a default web browser on the user's system.
+* We added the _K_ letter as the hardcoded symbol for both 32-bit and 64-bit architectures. The user has to start the app with either `--system 32` or `--system 64` arguments to start the app with the hardcoded symbol.
+* The user is able to draw their own symbols and teach them to the app. They just have to start the app with the `-l SIZE` and draw the symbol SIZE many times. Then they are able to use the symbol simply running `sudo ./app`.
 
 ## `app/tools/matrixanalyser.py`
  
-- Created a tool to visual the density of events being recorded by a touchpad. 
+* Created a tool to visual the density of events being recorded by a touchpad.
  
 ## `src/touchpadlib.h`
 
