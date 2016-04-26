@@ -70,7 +70,7 @@ if the drawn symbol might be one of the defined symbols.
   - The _colors_ of the points.
 Those values determine if the point represents a real point consisting of the x and y coordinates or if it is a special point which signalizes that the user raised a finger off the touchpad.
 
-- Subsequently, the program creates a new set of points. Those points are equidistant and scaled properly with respect to both the point 0,0 in the center of mass and the constant value of the difference between max/min coordinates.
+- Subsequently, the program creates a new set of points. Those points are equidistant from each other and scaled properly with respect to both the point 0,0 in the center of mass and the constant value of the difference between max/min coordinates.
 
 - In the end it calculates other necessary features from the new set of points. The current implementation involves:
 
