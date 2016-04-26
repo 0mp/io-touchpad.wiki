@@ -58,17 +58,26 @@ if the drawn symbol might be one of the defined symbols.
 
 ## `app/classifier/featureextractor.py`
 
-* Normalizing symbol.
+* The normalization of the symbol.
 
- Changes the format in which set of points is saved, so that it could be easily compared with other symbols and determine how they are similar, it is done in 3 steps:
+ Changes the format in which the set of points is saved, so that it could be easily compared with other symbols to determine if they are similar or not the similarity
 
-- Firstly, the program extracts from a given set of points values of interest, which are center of mass and length of the line, and "colors" of points which determine if the point assummed to be drawn or if it is artificially drawn point to signalize raise of a finger.
+ It is done in 3 steps:
 
-- After that program creates new set of points, which are equidistant and scaled properly with point 0,0 in the center of mass and with constant max/min coordinate value difference.
+ - Firstly, the program extracts the values of interest from the given set of points. The values are 
+  - The center of mass;
+  - The length of the line;
+  - The _colors_ of the points.
+Those values determine if the point represents a real point consisting of the x and y coordinates or if it is a special point which signalizes that the user raised a finger off the touchpad.
 
-- In the end it calculates other necessary features from new set of point, for now it calculates angles beetwen every line and x axis, and creates new list of points. 
+- Subsequently, the program creates a new set of points. Those points are equidistant and scaled properly with respect to both the point 0,0 in the center of mass and the constant value of the difference between max/min coordinates.
 
- Feature list for machine learning algorithm is joint list of coordinates, angles and colors. 
+- In the end it calculates other necessary features from the new set of points. The current implementation involves:
+
+  - Calculating the angles between every line and the x axis  
+  - Creating a new list of points.
+
+ The feature list used in the machine learning algorithm is a joint list of coordinates, angles and colors. 
 
 ## `Tests`
 
