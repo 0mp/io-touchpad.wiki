@@ -13,13 +13,13 @@
 
 * [Codecov Global Python Uploader](https://github.com/codecov/codecov-python)
 
-#### Travis CL
-
-* [Helpful `.travis.yml` which allowed me to configure SciPy and scikit-learn on Travis CL.](https://github.com/dnouri/nolearn/blob/5cbe38e5d67841f54984eb59fc1454ad1c08893d/.travis.yml)
-
 #### Landscape
 
 * [Repository their Landscape documentation.](https://github.com/landscapeio/landscape-docs)
+
+#### Travis CL
+
+* [Helpful `.travis.yml` which allowed me to configure SciPy and scikit-learn on Travis CL.](https://github.com/dnouri/nolearn/blob/5cbe38e5d67841f54984eb59fc1454ad1c08893d/.travis.yml)
 
 ## Python
 
