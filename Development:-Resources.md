@@ -9,6 +9,10 @@
 
 * [List of GitHub integration services](https://github.com/integrations/feature/code)
 
+#### Codecov
+
+* [Codecov Global Python Uploader](https://github.com/codecov/codecov-python)
+
 #### Travis CL
 
 * [Helpful `.travis.yml` which allowed me to configure SciPy and scikit-learn on Travis CL.](https://github.com/dnouri/nolearn/blob/5cbe38e5d67841f54984eb59fc1454ad1c08893d/.travis.yml)
