@@ -23,7 +23,7 @@
 
 ## Python
 
-### About Code Documentation
+### Code Documentation Guidelines
 
 * [Example Google Style Python Docstrings.](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html)
 
