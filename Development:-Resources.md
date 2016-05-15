@@ -27,6 +27,10 @@
 
 * [Example Google Style Python Docstrings.](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html)
 
+### Command line arguments
+
+* [Require subparsers](http://stackoverflow.com/questions/23349349/argparse-with-required-subparser)
+
 ### ctypes
 
 * [Dereferencing a pointer to a C structure.](https://tentacles666.wordpress.com/2012/01/21/python-ctypes-dereferencing-a-pointer-to-a-c/) 
