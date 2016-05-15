@@ -11,7 +11,7 @@
 
 # Classifier
 * classifier.py has been modified to work with many symbols.
-* Before classifying/learning, the drawn symbol is transformed to feature vector using featureextractor.py
+* Before classifying/learning, the drawn symbol is transformed to feature vector using featureextractor.py.
 * Classifying is being carried out by k-nn algorithm implemented in skcit-learn library.
 * After classifying the drawn symbol to the closest symbol from training set, there is a checking if the drawn symbol 
   is close enough to the symbol found by k-nn. The "distance tolerance" is also computed using Nearest Neighbors tools
