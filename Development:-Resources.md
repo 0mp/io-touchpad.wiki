@@ -27,9 +27,9 @@
 
 * [Example Google Style Python Docstrings.](http://sphinxcontrib-napoleon.readthedocs.org/en/latest/example_google.html)
 
-### Command line arguments
+### Command Line Arguments
 
-* [Require subparsers](http://stackoverflow.com/questions/23349349/argparse-with-required-subparser)
+* [Require subparsers.](http://stackoverflow.com/questions/23349349/argparse-with-required-subparser)
 
 ### ctypes
 
