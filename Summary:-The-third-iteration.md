@@ -20,10 +20,13 @@
 * The rest of the code has been fully documented and segmented into small classes.
 
 # Use cases
-* three use cases have been written :
+*Tthree use cases have been written :
   * "Symbol learning"
   * "Built-in symbol usage"
   * "Daily usage of the user-defined symbols"
-* with every use case comes diagram in UML.
+* With every use case comes diagram in UML.
 
 Document with use cases : https://docs.google.com/document/d/1GeNCTt9GOW0BI-MLfgnJfpmsCCEX9nfeICCWMj1eoHc/edit?usp=sharing
+"Symbol learning" diagram : https://drive.google.com/file/d/0B03MQjW6H32AdzJEei1SMFd2U1k/view?usp=sharing
+"Built-in symbol usage" diagram : https://drive.google.com/file/d/0B03MQjW6H32AdVBTMWtQaUhHUHM/view?usp=sharing
+"Daily usage of the user-defined symbols" diagram : https://drive.google.com/file/d/0B03MQjW6H32AVEkxcG1GeEZ3clE/view?usp=sharing
