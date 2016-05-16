@@ -18,3 +18,12 @@
 * featureextractor.py has been refactored, so now it is object oriented.
 * Curve class was created with thought of using different comparison features. It is now easy to add feature and test it, therefore it's easier to test different feature sets and pick the best one if we'd like to change to it.
 * The rest of the code has been fully documented and segmented into small classes.
+
+# Use cases
+* three use cases have been written :
+  * "Symbol learning"
+  * "Built-in symbol usage"
+  * "Daily usage of the user-defined symbols"
+* with every use case comes diagram in UML.
+
+Document with use cases : https://docs.google.com/document/d/1GeNCTt9GOW0BI-MLfgnJfpmsCCEX9nfeICCWMj1eoHc/edit?usp=sharing
