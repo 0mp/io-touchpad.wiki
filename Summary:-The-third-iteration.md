@@ -20,7 +20,7 @@
 * The rest of the code has been fully documented and segmented into small classes.
 
 # Use cases
-*Tthree use cases have been written :
+* Three use cases have been written :
   * "Symbol learning"
   * "Built-in symbol usage"
   * "Daily usage of the user-defined symbols"
