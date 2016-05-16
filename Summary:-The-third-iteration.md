@@ -26,7 +26,8 @@
   * "Daily usage of the user-defined symbols"
 * With every use case comes diagram in UML.
 
-Document with use cases : https://docs.google.com/document/d/1GeNCTt9GOW0BI-MLfgnJfpmsCCEX9nfeICCWMj1eoHc/edit?usp=sharing
-"Symbol learning" diagram : https://drive.google.com/file/d/0B03MQjW6H32AdzJEei1SMFd2U1k/view?usp=sharing
-"Built-in symbol usage" diagram : https://drive.google.com/file/d/0B03MQjW6H32AdVBTMWtQaUhHUHM/view?usp=sharing
-"Daily usage of the user-defined symbols" diagram : https://drive.google.com/file/d/0B03MQjW6H32AVEkxcG1GeEZ3clE/view?usp=sharing
+* Documents and diagrams : 
+  * Document with use cases : https://docs.google.com/document/d/1GeNCTt9GOW0BI-MLfgnJfpmsCCEX9nfeICCWMj1eoHc/edit?usp=sharing
+  * "Symbol learning" diagram : https://drive.google.com/file/d/0B03MQjW6H32AdzJEei1SMFd2U1k/view?usp=sharing
+  * "Built-in symbol usage" diagram : https://drive.google.com/file/d/0B03MQjW6H32AdVBTMWtQaUhHUHM/view?usp=sharing
+  * "Daily usage of the user-defined symbols" diagram : https://drive.google.com/file/d/0B03MQjW6H32AVEkxcG1GeEZ3clE/view?usp=sharing
