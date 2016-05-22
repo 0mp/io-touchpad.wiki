@@ -21,6 +21,12 @@
 
 * [Helpful `.travis.yml` which allowed me to configure SciPy and scikit-learn on Travis CL.](https://github.com/dnouri/nolearn/blob/5cbe38e5d67841f54984eb59fc1454ad1c08893d/.travis.yml)
 
+## GitHub
+
+### Hyphens in the titles of Wiki pages.
+
+* [Just use the `‐` (Hyphen or U+2010) instead of the `-` (Hyphen-Minus or U+002D).](https://github.com/gollum/gollum/issues/764#issuecomment-159334607)
+
 ## Python
 
 ### Code Documentation Guidelines
