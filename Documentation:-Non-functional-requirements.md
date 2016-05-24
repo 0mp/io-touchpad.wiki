@@ -1,0 +1,42 @@
+## Definitions
+
+### Symbol
+
+A symbol is what the user can draw on a touchpad and expect that the app will learn, recognize or ignore it - the app's behaviour depends whether the symbol is known to the app or not.
+
+## Portability
+
+- The app should work on most GNU/Linux distributions because it uses the `linux/input.h` header.  
+At the moment every release is tested on:
+  - Ubuntu 15.10 (64-bit) GNU/Linux;
+  - BunsenLabs Hydrogen (i386) GNU/Linux.
+- The app requires a touchpad to be present on the machine. The behaviour is undefined if there is no touchpad available on the work station.
+
+
+## Reliability
+
+- The app should be able to have the response time under 3 seconds when running along a modern web browser like Firefox and a few terminal emulators.
+
+
+## Efficiency
+
+- The app should have a _reasonable_ CPU usage. _Reasonable_ means that the app should occupy not more than 50% of the CPU time on Hasee Q540S running BunsenLabs Hydrogen (i386) GNU/Linux. At the moment altough it occupies around 100% of the CPU it does not freeze the system.
+
+
+## Usability
+
+- The app should correctly detect the symbol drawn in 90% of time.
+
+## Testability
+
+- The Python modules can be tested with the pytest unit tests.
+- The touchpadlib library can be tested with [evemu](https://www.freedesktop.org/wiki/Evemu/).
+
+## Understanability
+
+- The code is splitted into modules.
+- The code is well documented. [Google Style Python Docstrings guidelines](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) is the preferred style of documenting the code.
+
+## Modifiability
+
+- @TODO
