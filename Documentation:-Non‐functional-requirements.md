@@ -1,13 +1,26 @@
-## Definitions
+# Definitions
 
-### command
+#### command
 
 Every symbol has its command. When a symbol is detected a related command is executed by the app.
 
-### symbol
+#### symbol
 
 A symbol is what the user can draw on a touchpad and expect that the app will learn, recognize or ignore it - the app's behaviour depends whether the symbol is known to the app or not.
 
+
+# Non‐functional requirements
+
+## Efficiency
+
+- The app should have a _reasonable_ CPU usage. _Reasonable_ means that the app should occupy not more than 50% of the CPU time on Hasee Q540S running BunsenLabs Hydrogen (i386) GNU/Linux.  
+At the moment it occupies around 100% of the CPU; it does not freeze the system however.
+
+## Modifiability
+
+- The code should be structured in such a way that it is possible to add new features. The possible modifications which could be quite easily added to the project at the moment are:
+ - GUI;
+ - The possibility to modify the commands assigned to symbols.
 
 ## Portability
 
@@ -17,37 +30,20 @@ At the moment every release is tested on:
   - BunsenLabs Hydrogen (i386) GNU/Linux.
 - The app requires a touchpad to be present on the machine. The behaviour is undefined if there is no touchpad available on the work station.
 
-
 ## Reliability
 
 - The app should be able to have the response time under 3 seconds when running along a modern web browser like Firefox and a few terminal emulators.
-
-
-## Efficiency
-
-- The app should have a _reasonable_ CPU usage. _Reasonable_ means that the app should occupy not more than 50% of the CPU time on Hasee Q540S running BunsenLabs Hydrogen (i386) GNU/Linux.  
-At the moment it occupies around 100% of the CPU; it does not freeze the system however.
-
-
-## Usability
-
-- The app should correctly detect the symbol drawn in 90% of time.
-
 
 ## Testability
 
 - The Python modules can be tested with the `pytest` unit tests. 
 - The code coverage should be above 90%.
 
-
-## Understanability
+## Understandability
 
 - The code should be splitted into modules.
 - The code should be well documented. We follow the [Google Style Python Docstrings guidelines](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) as our preferred style of documenting the code.
 
+## Usability
 
-## Modifiability
-
-- The code should be structured in such a way that it is possible to add new features. The possible modifications which could be quite easily added to the project at the moment are:
- - GUI;
- - The possibility to modify the commands assigned to symbols.
+- The app should correctly detect the symbol drawn in 90% of time.
