@@ -39,4 +39,6 @@ At the moment every release is tested on:
 
 ## Modifiability
 
-- @TODO
+- The code is structured in such a way that it is possible to add new features. The possible modifications which could be quite easily added to the project at the moment are:
+ - GUI;
+ - The possibility to modify the commands assigned to symbols.
