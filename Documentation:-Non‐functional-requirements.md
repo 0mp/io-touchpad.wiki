@@ -25,25 +25,29 @@ At the moment every release is tested on:
 
 ## Efficiency
 
-- The app should have a _reasonable_ CPU usage. _Reasonable_ means that the app should occupy not more than 50% of the CPU time on Hasee Q540S running BunsenLabs Hydrogen (i386) GNU/Linux. At the moment altough it occupies around 100% of the CPU it does not freeze the system.
+- The app should have a _reasonable_ CPU usage. _Reasonable_ means that the app should occupy not more than 50% of the CPU time on Hasee Q540S running BunsenLabs Hydrogen (i386) GNU/Linux.  
+At the moment it occupies around 100% of the CPU; it does not freeze the system however.
 
 
 ## Usability
 
 - The app should correctly detect the symbol drawn in 90% of time.
 
+
 ## Testability
 
-- The Python modules can be tested with the pytest unit tests.
-- The touchpadlib library can be tested with [evemu](https://www.freedesktop.org/wiki/Evemu/).
+- The Python modules can be tested with the `pytest` unit tests. 
+- The code coverage should be above 90%.
+
 
 ## Understanability
 
-- The code is splitted into modules.
-- The code is well documented. [Google Style Python Docstrings guidelines](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) is the preferred style of documenting the code.
+- The code should be splitted into modules.
+- The code should be well documented. We follow the [Google Style Python Docstrings guidelines](http://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html) as our preferred style of documenting the code.
+
 
 ## Modifiability
 
-- The code is structured in such a way that it is possible to add new features. The possible modifications which could be quite easily added to the project at the moment are:
+- The code should be structured in such a way that it is possible to add new features. The possible modifications which could be quite easily added to the project at the moment are:
  - GUI;
  - The possibility to modify the commands assigned to symbols.
