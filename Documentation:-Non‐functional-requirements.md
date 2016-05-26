@@ -46,4 +46,4 @@ At the moment every release is tested on:
 
 ## Usability
 
-- The app should correctly detect the symbol drawn in 90% of time.
+- The app should correctly recognise the drawn symbol in 90% of time.
