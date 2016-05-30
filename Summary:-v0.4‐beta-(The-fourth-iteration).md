@@ -8,7 +8,7 @@ The document is available [here][nonfunc].
 
  Use cases is self-contained and separated from UI. 
  Included a little dictionary.
- New use cases UML diagram instead of three cases.
+ New use cases UML diagram instead of three diagrams for every case.
  [Use-cases][uc_link]
 
 ## CLI (@0mp)
