@@ -34,7 +34,7 @@ The positional and optional arguments for each subcommand are available after ru
 
 # Extras
 
-## Test suites (@piotrekp1)
+## Tests (@piotrekp1)
 
 Tests for:
   
