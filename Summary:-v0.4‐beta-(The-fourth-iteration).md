@@ -30,8 +30,7 @@ The positional and optional arguments for each subcommand are available after ru
 
 ## Implementation of the subcommands available in the CLI (@michal7352)
 
-Delete symbol option has been added to classifier. Databox module has been supplemented with options for adding activating, deactivating, deleting, modifying commands.
-
+An option to delete a symbol has been added to the classifier. The databox module has been supplemented with options for adding, activating, deactivating, deleting, modifying commands.
 
 
 # Extras
