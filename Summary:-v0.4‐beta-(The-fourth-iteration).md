@@ -26,7 +26,7 @@ The command line interface has been significantly improved and extended. This is
 
 The positional and optional arguments for each subcommand are available after running `./app.py subcommand -h`.
 
-## Implement the subcommands available in the CLI (@michal7352)
+## Implementation of the subcommands available in the CLI (@michal7352)
 
 **TODO**
 
