@@ -6,7 +6,9 @@ The document is available [here][nonfunc].
 
 ## Documentation: Improved use cases (@RjiukYagami)
 
-**TODO**
+ Use cases is self-contained and separated from UI. 
+ Included a little dictionary.
+ New use cases UML diagram instead of three cases.
 
 ## CLI (@0mp)
 
