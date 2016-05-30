@@ -6,7 +6,7 @@ Every symbol has its command. When a symbol is detected a related command is exe
 
 #### symbol
 
-A symbol is what the user can draw on a touchpad and expect that the app will learn, recognize or ignore it - the app's behaviour depends whether the symbol is known to the app or not.
+A symbol is what the user can draw on a touchpad. When a symbol is drawn the app learns, recognizes or ignores it - the app's behaviour depends whether the symbol is known to the app or not.
 
 
 # Non‐functional requirements
