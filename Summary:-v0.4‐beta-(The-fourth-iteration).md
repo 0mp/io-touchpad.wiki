@@ -4,6 +4,18 @@
 
 The document is available [here][nonfunc]. 
 
+## Documentation: Improved use cases (@RjiukYagami)
+
+**TODO**
+
+## CLI (@0mp)
+
+**TODO**
+
+## Implement the subcommands available in the CLI (@michal7352)
+
+**TODO**
+
 
 
 # Extras
