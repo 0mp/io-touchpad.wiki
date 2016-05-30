@@ -2,7 +2,7 @@
 
 #### command
 
-Every symbol has its command. When a symbol is detected a related command is executed by the app.
+Every symbol has its command. When a symbol is detected a related command is executed by the app. Commands are just shell commands like `touch`, `mkdir` or `firefox`.
 
 #### symbol
 
