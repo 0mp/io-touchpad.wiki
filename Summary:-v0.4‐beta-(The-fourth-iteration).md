@@ -28,7 +28,7 @@ The positional and optional arguments for each subcommand are available after ru
 
 ## Implementation of the subcommands available in the CLI (@michal7352)
 
-**TODO**
+Delete symbol option has been added to classifier. Databox module has been supplemented with options for adding activating, deactivating, deleting symbols.
 
 
 
