@@ -4,12 +4,14 @@
 
 The document is available [here][nonfunc]. 
 
+
 ## Documentation: Improved use cases (@RjiukYagami)
 
- Use cases is self-contained and separated from UI. 
- Included a little dictionary.
- New use cases UML diagram instead of three diagrams for every case.
- [Use-cases][uc_link]
+- The use cases are self-contained and separated from the UI. 
+- A little dictionary is included.
+- In the previous iteration every the use case had its own diagram. Now they are all integrated into one UML diagram containing all the use cases.
+ 
+[Link to the use cases.][uc_link]
 
 ## CLI (@0mp)
 
