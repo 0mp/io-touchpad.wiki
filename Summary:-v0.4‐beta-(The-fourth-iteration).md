@@ -10,7 +10,7 @@ The document is available [here][nonfunc].
 
 ## CLI (@0mp)
 
-**TODO**
+The command line interface has been significantly improved and extended. This is the current state of the command line arguments.
 
 ## Implement the subcommands available in the CLI (@michal7352)
 
