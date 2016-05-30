@@ -30,7 +30,8 @@ The positional and optional arguments for each subcommand are available after ru
 
 ## Implementation of the subcommands available in the CLI (@michal7352)
 
-An option to delete a symbol has been added to the classifier. The databox module has been supplemented with options for adding, activating, deactivating, deleting, modifying commands.
+Delete symbol option has been added to classifier. Databox module has been supplemented with options for adding activating, deactivating, deleting, modifying commands.
+
 
 
 # Extras
@@ -44,3 +45,5 @@ Tests for:
 - classifier.
 
 Although at the moment the tests for the classifier module are not merged into the master branch due to an unexpected behaviour we've encountered they will be used as a head to test the refactored classifier (issue [#143](https://github.com/0mp/io-touchpad/issues/143)) in the future.
+
+[nonfunc]: https://github.com/0mp/io-touchpad/wiki/Documentation:-Non%E2%80%90functional-requirements
