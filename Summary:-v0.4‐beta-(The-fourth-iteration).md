@@ -12,6 +12,20 @@ The document is available [here][nonfunc].
 
 The command line interface has been significantly improved and extended. This is the current state of the command line arguments.
 
+| Subcommand | Description |
+|---|---|
+| activate  | activate selected symbols to be recognisable by the app |
+| add       | undertake a learning session in order to add a new symbol |
+| deactivate | deactivate selected symbols; the app will not recognise those symbols; it is be possible to reactivate any of those symbols in the future |
+| delete    | delete selected symbols; the selected symbols will be removed and lost forever |
+| list      | list all the available symbols (both activated and deactivated) |
+| modify    | modify the command assigned to a symbol |
+| redraw    | redraw a symbol while retaining the command related to that symbol |
+| repeat    | repeat the learning process of all thesymbols; use the --symbol option to repeat the process for only one symbol |
+| run       | run the app using either hardcoded or user-defined symbols |
+
+The positional and optional arguments for each subcommand are available after running `./app.py subcommand -h`.
+
 ## Implement the subcommands available in the CLI (@michal7352)
 
 **TODO**
