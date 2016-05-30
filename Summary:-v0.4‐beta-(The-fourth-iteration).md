@@ -8,7 +8,7 @@ The document is available [here][nonfunc].
 
  Use cases is self-contained and separated from UI. 
  Included a little dictionary.
- New use cases UML diagram instead of three cases. [Use-cases]([nonfunc]: https://github.com/0mp/io-touchpad/wiki/Documentation:-Non%E2%80%90functional-requirements)
+ New use cases UML diagram instead of three cases.
 
 ## CLI (@0mp)
 
@@ -44,5 +44,3 @@ Tests for:
 - classifier.
 
 Although at the moment the tests for the classifier module are not merged into the master branch due to an unexpected behaviour we've encountered they will be used as a head to test the refactored classifier (issue [#143](https://github.com/0mp/io-touchpad/issues/143)) in the future.
-
-[nonfunc]: https://github.com/0mp/io-touchpad/wiki/Documentation:-Non%E2%80%90functional-requirements
