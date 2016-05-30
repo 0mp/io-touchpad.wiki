@@ -8,7 +8,7 @@ The document is available [here][nonfunc].
 
  Use cases is self-contained and separated from UI. 
  Included a little dictionary.
- New use cases UML diagram instead of three cases.
+ New use cases UML diagram instead of three cases. [Use-cases]([nonfunc]: https://github.com/0mp/io-touchpad/wiki/Documentation:-Non%E2%80%90functional-requirements)
 
 ## CLI (@0mp)
 
