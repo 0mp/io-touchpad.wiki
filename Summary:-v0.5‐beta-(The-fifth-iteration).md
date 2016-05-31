@@ -13,10 +13,11 @@ Issues: [#181](../issues/181)
 - Updated the milestone and the vision document. 
 - Created this Wiki page.
 
-### Improve non-functional requirements 
+### Improve non-functional requirements  (@[0mp])
 Issues: [#178](../issues/178)
 
-**TODO**
+- Changed the name of the _modifiability_ section to _extensibility_.
+- Split _Non-functional requirements_ to _Programming guidelines_ and _Non-functional requirements_.
 
 ### Fix use cases
 Issues: [#179](../issues/179)
