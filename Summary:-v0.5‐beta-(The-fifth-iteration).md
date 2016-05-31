@@ -7,17 +7,17 @@ Issues: [#112](../issues/112)
 
 **TODO**
 
-### Update the vision document (@?)
+### Update the vision document
 Issues: [#181](../issues/181)
 
 **TODO**
 
-### Improve non-functional requirements (@?)
+### Improve non-functional requirements 
 Issues: [#178](../issues/178)
 
 **TODO**
 
-### Fix use cases (@?)
+### Fix use cases
 Issues: [#179](../issues/179)
 
 **TODO**
