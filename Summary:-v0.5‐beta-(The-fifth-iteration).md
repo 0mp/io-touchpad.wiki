@@ -1,3 +1,51 @@
 # Issues from within the scope of the fourth iteration
 
+## Documentation
+
+### Architecture
+Issues: [#112](../issues/112)
+
+**TODO**
+
+### Update the vision document (@?)
+Issues: [#181](../issues/181)
+
+**TODO**
+
+### Improve non-functional requirements (@?)
+Issues: [#178](../issues/178)
+
+**TODO**
+
+### Fix use cases (@?)
+Issues: [#179](../issues/179)
+
+**TODO**
+
+
+## Features
+Issues: [#126](../issues/126)
+
+
+## Performance
+Issues: [#166](../issues/166), [#42](../issues/42)
+
+**TODO**
+
+
+## Refactoring
+Issues: [#143](../issues/143), [#138](../issues/138)
+
+
+## Tests
+Issues: [#167](../issues/167)
+
+**TODO**
+
+
+## UX
+Issues: [#165](../issues/165)
+
+**TODO**
+
 # Extras
