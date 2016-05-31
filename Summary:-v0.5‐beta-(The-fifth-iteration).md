@@ -7,10 +7,11 @@ Issues: [#112](../issues/112)
 
 **TODO**
 
-### Update the vision document
+### Update the vision document (@[0mp])
 Issues: [#181](../issues/181)
 
-**TODO**
+- Updated the milestone and the vision document. 
+- Created this Wiki page.
 
 ### Improve non-functional requirements 
 Issues: [#178](../issues/178)
@@ -49,3 +50,5 @@ Issues: [#165](../issues/165)
 **TODO**
 
 # Extras
+
+[0mp]: https://github.com/0mp
