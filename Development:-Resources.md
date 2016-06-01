@@ -15,7 +15,7 @@
 
 #### Landscape
 
-* [Repository their Landscape documentation.](https://github.com/landscapeio/landscape-docs)
+* [Repository with the Landscape documentation.](https://github.com/landscapeio/landscape-docs)
 
 #### Travis CL
 
