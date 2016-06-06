@@ -8,7 +8,38 @@ This diagram is also available in:
 
 ## Use cases
 
-**TODO**
+### Activate a symbol
+
+#### Background
+Assume that we have an inactive symbol called _umbrella-o_. 
+
+#### Use case
+- Run `./app activate -s umbrella-o`.
+
+#### Result
+Now our _umbrella-o_ is active 
+
+Add a symbol
+
+Deactivate a symbol
+
+Delete a symbol
+
+Export settings
+
+Import settings
+
+List all symbols
+
+Modify a symbol's command
+
+Redraw a symbol
+
+Repeat a learning session for a symbol
+
+Run with built-in symbols
+
+Run with user symbols
 
 
 ## Resources
