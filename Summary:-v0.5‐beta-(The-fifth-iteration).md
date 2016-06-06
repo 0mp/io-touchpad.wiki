@@ -40,7 +40,7 @@ Issues: [#166](../issues/166), [#42](../issues/42)
 The changes in the source code are available [here](https://github.com/0mp/io-touchpad/pull/182/files).
 
 - Removed the while loops which were actively waiting. 
-- Introduced a `condiditon` variable which allows:
+- Introduced a `condiditon` variable which is shared between threads. It allows:
  - the application thread to go to sleep if:
     - there are no new points to process;
     - the set of points collected so far is not ready to be treated as one symbol;
@@ -60,10 +60,15 @@ Issues: [#167](../issues/167)
 
 
 ## UX
-Issues: [#165](../issues/165)
+Issues: [#165](../issues/165), [#177](../issues/177)
+
+### ([#165](../issues/165))
 
 > **TODO**
 
+### Improve the help message of the `redraw` subcommand ([#177](../issues/177)) (@[0mp])
+
+- I updated the description of the subcommand in the help message.
 
 # Extras
 
