@@ -34,10 +34,17 @@ Issues: [#126](../issues/126)
 > **TODO**
 
 
-## Performance
+## Performance (@[0mp])
 Issues: [#166](../issues/166), [#42](../issues/42)
 
-> **TODO**
+The changes in the source code are available [here](https://github.com/0mp/io-touchpad/pull/182/files).
+
+- Removed the while loops which were actively waiting. 
+- Introduced a `condiditon` variable which allows:
+ - the application thread to go to sleep if:
+  - there are no new points to process;
+  - the set of points collected so far is not ready to be treated as one symbol;
+ - the listener thread to wake up the application thread if it added a new point onto the queue.
 
 
 ## Refactoring
