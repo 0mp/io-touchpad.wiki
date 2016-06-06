@@ -46,9 +46,18 @@ The _umbrella-o_ symbol is no longer recognisable by the app. No command will
 be triggered when the user draws this symbol.
 
 ## Delete a symbol
+
 ### Background
+We assume that the user already created a symbol _umbrella-o_ and wants to
+delete it now.
+
 ### Use case
+- Run `./app.py delete -s umbrella-o`.
+
 ### Result
+The _umbrella-o_ symbol is now deleted from the app. All the files related to
+this symbols were deleted as well. The app relearns how to recognise the
+remaining symbols in order to boost accuracy and performance.
 
 ## Export settings
 ### Background
