@@ -73,8 +73,23 @@ remaining symbols in order to boost accuracy and performance.
 
 ## List all symbols
 ### Background
+Assume there are 3 user-defined symbols:
+| Name | Command | _active_/_inactive_ |
+|---|---|---|
+|_small-g_|`gedit`|_active_|
+|_large-g_|`gedit`|_inactive_|
+|_umbrella-o_|`firefox`|_active_|
+
 ### Use case
+- Run `./app.py list`.
+
 ### Result
+The app should print the those lines in return:
+```
+small-g	gedit	active
+large-g	gedit	inactive
+umbrella-o	firefox	active
+```
 
 ## Modify a symbol's command
 ### Background
