@@ -11,19 +11,25 @@ This diagram is also available in:
 ## Activate a symbol
 
 ### Background
-Assume that we have an inactive symbol called _umbrella-o_. 
+Assume that we have an inactive symbol called _umbrella-o_.
 
 ### Use case
-- Run `./app activate -s umbrella-o`.
+- Run `./app.py activate -s umbrella-o`.
 
 ### Result
-Now our _umbrella-o_ is active 
+Now our _umbrella-o_ is active
 
 ## Add a symbol
 
 ### Background
+The user will add a symbol called _umbrella-o_. The command assigned to the symbol will be `firefox` with no additional arguments.
+
 ### Use case
+- Run `./app.py 5 umbrella-o firefox ''`.
+- Draw the symbol 5 times as prompted by the app.
+
 ### Result
+The user should be able now to lanuch Firefox by drawing their _umbrella-o_ on their touchpad when they start the app with `./app.py run user`.
 
 ## Deactivate a symbol
 ### Background
