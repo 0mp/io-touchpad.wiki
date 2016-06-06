@@ -58,6 +58,7 @@ The changes in the source code are available [here](https://github.com/0mp/io-to
 
 ## Tests (@[piotrekp1])
 Issues: [#143](../issues/143) 
+
 Split classifier functions into smaller functions, created tests for classifier
 
 ## Refactoring (@[piotrekp1])
