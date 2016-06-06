@@ -19,10 +19,12 @@ Issues: [#178](../issues/178)
 - Changed the name of the _modifiability_ section to _extensibility_.
 - Split _Non-functional requirements_ to _Programming guidelines_ and _Non-functional requirements_.
 
-### Fix use cases
+### Fix use cases (@[0mp])
 Issues: [#179](../issues/179)
 
-> **TODO**
+- Redesigned [the use cases Wiki page](https://github.com/0mp/io-touchpad/wiki/Documentation:-Use-cases).
+- Created [a new diagram](https://github.com/0mp/io-touchpad/wiki/Documentation:-Use-cases#diagram).
+- Added [the use cases for all the subcommands](https://github.com/0mp/io-touchpad/wiki/Documentation:-Use-cases#use-cases).
 
 
 ## Features
