@@ -1,14 +1,18 @@
-* Three use cases have been written:
-  * _Symbol learning_
-  * _Built-in symbol usage_
-  * _Daily usage of the user-defined symbols_
-* For all use cases there is a simple diagram.
+## Diagram
 
-* Documents and diagrams: 
-  * [Document with use cases](https://docs.google.com/document/d/1GeNCTt9GOW0BI-MLfgnJfpmsCCEX9nfeICCWMj1eoHc/edit?usp=sharing)
-  * [_Use cases diagram_](https://drive.google.com/file/d/0B03MQjW6H32ANk9DSExMYmNraDQ/view)
-  
+![Diagram][diagram-png]
+
+This diagram is also available in [the .pdf format][diagram-pdf] and [ the .html format][diagram-html] which can be used to modify the diagram on [draw.io](draw.io).
+
+## Use cases
+
+**TODO**
+
 
 ## Resources
 
 * http://alistair.cockburn.us/get/2465
+
+[diagram-png]: http://imgur.com/UerD8WS.png
+[diagram-pdf]: https://drive.google.com/file/d/0B0bb02dRT_QcSktuemw5bW83bHM/view?usp=sharing
+[diagram-html]: https://drive.google.com/open?id=0B0bb02dRT_QcR3hRVVFkeXozQ2c
