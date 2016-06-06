@@ -46,6 +46,7 @@ The changes in the source code are available [here](https://github.com/0mp/io-to
     - the set of points collected so far is not ready to be treated as one symbol;
  - the listener thread 
     - to wake up the application thread if it added a new point onto the queue.
+- The performance increased significantly; before this improvement the app took 100% of the CPU time and now it dropped down to 2%.
 
 
 ## Refactoring
