@@ -63,6 +63,7 @@ Split classifier functions into smaller functions, created tests for classifier
 
 ## Refactoring (@[piotrekp1])
 Issues: [#138](../issues/138) 
+
 Changed the way we open files in classifier from 'open do close' to 'with open'.
 
 
