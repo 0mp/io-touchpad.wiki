@@ -4,15 +4,13 @@ Module diagram: [Diagram_modules](https://drive.google.com/file/d/0B03MQjW6H32AR
 
 ### Proccess View
 
-Concurrency diagram:
-https://drive.google.com/file/d/0B03MQjW6H32AM3BKUFlvLUxQZzA/view?usp=sharing
+Concurrency diagram: [Diagram_concurrency](https://drive.google.com/file/d/0B03MQjW6H32ARFVCN3R3bWNsUTA/view?usp=sharing)
 
-Modules communication during one of use cases : INCOMING
+Modules communication during one of use cases : [Diagram_communication](https://drive.google.com/file/d/0B03MQjW6H32ATXF1eTF5QTBoa0E/view?usp=sharing)
 
 ### Development view (subsystem decomposition)
 
-Every layers are dependent on layers above them 
-https://drive.google.com/file/d/0B03MQjW6H32AeTljQXpMS2lvdDQ/view?usp=sharing
+Layer style dependencies: [Diagram_dependencies](https://drive.google.com/file/d/0B03MQjW6H32AbFhmQmlJMFBLWEE/view?usp=sharing)
 
 ## Resources
 
