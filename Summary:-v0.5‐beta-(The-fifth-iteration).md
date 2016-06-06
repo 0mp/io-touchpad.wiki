@@ -56,17 +56,21 @@ The changes in the source code are available [here](https://github.com/0mp/io-to
     - to wake up the application thread if it added a new point onto the queue.
 - The performance increased significantly; before this improvement the app took 100% of the CPU time and now it dropped down to 2%.
 
+## Tests (@[piotrekp1])
+Issues: [#143](../issues/143) (not finished)
+Split classifier functions into smaller functions, created tests for classifier
+
+## Refactoring (@[piotrekp1])
+Issues: [#138](../issues/138)
+Changed the way we open files in classifier.
+
 ### ([#166](../issues/166))
 
 > **TODO**
 
 ## Refactoring
-Issues: [#143](../issues/143), [#138](../issues/138)
-
-> **TODO**
-
-## Tests
 Issues: [#143](../issues/143)
+
 
 > **TODO**
 ## UX
@@ -85,3 +89,4 @@ Issues: [#165](../issues/165), [#177](../issues/177)
 [0mp]: https://github.com/0mp
 [RjiukYagami]: https://github.com/RjiukYagami
 [michal7352]: https://github.com/michal7352
+[piotrekp1]: https://github.com/piotrekp1
