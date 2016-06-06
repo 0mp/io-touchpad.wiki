@@ -65,6 +65,10 @@ Issues: [#143](../issues/143), [#138](../issues/138)
 
 > **TODO**
 
+## Tests
+Issues: [#143](../issues/143)
+
+> **TODO**
 ## UX
 Issues: [#165](../issues/165), [#177](../issues/177)
 
