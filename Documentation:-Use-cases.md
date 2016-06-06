@@ -139,14 +139,28 @@ the accuracy of the symbol recognition.
 
 ## Run with built-in symbols
 ### Background
+The user wants to run the app with the predefined symbol set which is
+included in every release. Assume that the user is running a 64-bit GNU/Linux
+distribution.
+
 ### Use case
+- Run `./app.py run 64`.
+
 ### Result
+The user can use the hardcoded symbols like *small_a* (as of the
+[v0.4-beta release](https://github.com/0mp/io-touchpad/releases/tag/v0.4-beta)).
 
 ## Run with user symbols
-### Background
-### Use case
-### Result
 
+### Background
+Assume the user already added some symbols to the app.
+
+### Use case
+- Run `./app.py run user`.
+
+### Result
+Now whenever the user draws an acvite symbol the command assosiated with that
+symbol is run.
 
 # Resources
 
