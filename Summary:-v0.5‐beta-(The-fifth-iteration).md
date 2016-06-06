@@ -25,6 +25,7 @@ Issues: [#179](../issues/179)
 - Redesigned [the use cases Wiki page](https://github.com/0mp/io-touchpad/wiki/Documentation:-Use-cases).
 - Created [a new diagram](https://github.com/0mp/io-touchpad/wiki/Documentation:-Use-cases#diagram).
 - Added [the use cases for all the subcommands](https://github.com/0mp/io-touchpad/wiki/Documentation:-Use-cases#use-cases).
+- Applied the suggestions from the [#179](../issues/179) issue.
 
 
 ## Features
