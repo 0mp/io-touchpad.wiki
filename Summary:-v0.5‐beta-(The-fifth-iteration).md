@@ -37,7 +37,7 @@ Issues: [#179](../issues/179)
 ## Features
 Issues: [#126](../issues/126)
 
-> **TODO**
+Now, user can export the current state of her/his settings (stored in files of classifier and databox), and import it any time later.
 
 
 ## Performance 
