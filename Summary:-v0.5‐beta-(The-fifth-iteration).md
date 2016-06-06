@@ -11,7 +11,7 @@ Issues: [#112](../issues/112)
  * _Process View_
  * _Development View (subsystem decomposition)_
 
-Link to [the architecture document.](https://github.com/0mp/io-touchpad/wiki/Documentation:-Architecture).
+Link to [the architecture document](https://github.com/0mp/io-touchpad/wiki/Documentation:-Architecture).
 
 ### Update the vision document (@[0mp])
 Issues: [#181](../issues/181)
