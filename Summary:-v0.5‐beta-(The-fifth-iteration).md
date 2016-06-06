@@ -34,10 +34,10 @@ Issues: [#179](../issues/179)
 - Applied the suggestions from the [#179](../issues/179) issue.
 
 
-## Features
+## Features (@[michal7352])
 Issues: [#126](../issues/126)
 
-Now, user can export the current state of her/his settings (stored in files of classifier and databox), and import it any time later.
+Now, the user can export the current state of his/her settings (stored in files of classifier and databox) and import them anytime.
 
 
 ## Performance 
@@ -80,3 +80,4 @@ Issues: [#165](../issues/165), [#177](../issues/177)
 
 [0mp]: https://github.com/0mp
 [RjiukYagami]: https://github.com/RjiukYagami
+[michal7352]: https://github.com/michal7352
