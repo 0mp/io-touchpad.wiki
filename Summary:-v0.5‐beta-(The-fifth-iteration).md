@@ -2,7 +2,7 @@
 
 ## Documentation
 
-### Architecture (@[RjiukYagami])
+### Architecture 
 
 * Added the architecture views of are based on the "4 + 1 architecture" idea.
  * _Logical View_
