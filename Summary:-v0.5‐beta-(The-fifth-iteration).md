@@ -42,9 +42,10 @@ The changes in the source code are available [here](https://github.com/0mp/io-to
 - Removed the while loops which were actively waiting. 
 - Introduced a `condiditon` variable which allows:
  - the application thread to go to sleep if:
-  - there are no new points to process;
-  - the set of points collected so far is not ready to be treated as one symbol;
- - the listener thread to wake up the application thread if it added a new point onto the queue.
+    - there are no new points to process;
+    - the set of points collected so far is not ready to be treated as one symbol;
+ - the listener thread 
+    - to wake up the application thread if it added a new point onto the queue.
 
 
 ## Refactoring
