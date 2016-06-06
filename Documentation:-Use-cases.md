@@ -125,8 +125,17 @@ the letter _S_.
 
 ## Repeat a learning session for a symbol
 ### Background
+The user tinkered around with the parameters of the classifier module to
+improve the accuracy of the app. Now they have to repeat the learning process
+of all the symbols to have their improvements applied. Let's assume that there
+is only one user-defined symbol called _umbrella-o_.
+
 ### Use case
+- Run `./app.py relearn -s umbrella-o`.
+
 ### Result
+The app relearned the symbols and the user can now test if their work improve
+the accuracy of the symbol recognition.
 
 ## Run with built-in symbols
 ### Background
