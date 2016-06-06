@@ -1,4 +1,4 @@
-## Diagram
+# Diagram
 
 ![Diagram][diagram-png]
 
@@ -6,17 +6,17 @@ This diagram is also available in:
 - [the .pdf format][diagram-pdf];
 - [the .html format][diagram-html] which can be used to modify the diagram on [draw.io](draw.io).
 
-## Use cases
+# Use cases
 
-### Activate a symbol
+## Activate a symbol
 
-#### Background
+### Background
 Assume that we have an inactive symbol called _umbrella-o_. 
 
-#### Use case
+### Use case
 - Run `./app activate -s umbrella-o`.
 
-#### Result
+### Result
 Now our _umbrella-o_ is active 
 
 Add a symbol
@@ -42,7 +42,7 @@ Run with built-in symbols
 Run with user symbols
 
 
-## Resources
+# Resources
 
 * http://alistair.cockburn.us/get/2465
 
