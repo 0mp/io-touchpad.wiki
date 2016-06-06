@@ -1,5 +1,3 @@
-# REMEMBER ABOUT THE `import`/`export` use cases!
-
 # Diagram
 
 ![Diagram][diagram-png]
@@ -63,19 +61,27 @@ remaining symbols in order to boost accuracy and performance.
 
 ## Export settings
 
-> **TODO**
-
 ### Background
+The user wants to backup the symbols/settings that are stored by the app. They save it in the `/tmp/iotouchpad-settings` file.
+
 ### Use case
+- Run `./app.py export /tmp/iotouchpad-settings`.
+
 ### Result
+The settings (symbols) of the app are now stored in the `/tmp/iotouchpad-settings` file ready to be
+imported in the future.
 
 ## Import settings
 
-> **TODO**
-
 ### Background
+The user exported the symbols from the app to a file `/tmp/iotouchpad-settings` some time ago. 
+Now they want to import this file into the app.
+
 ### Use case
+- Run `./app.py import /tmp/iotouchpad-settings`.
+
 ### Result
+The settings (symbols) from the `/tmp/iotouchpad-settings` file are loaded into the app.
 
 ## List all symbols
 ### Background
