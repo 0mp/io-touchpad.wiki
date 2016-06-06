@@ -32,9 +32,18 @@ The user will add a symbol called _umbrella-o_. The command assigned to the symb
 The user should be able now to lanuch Firefox by drawing their _umbrella-o_ on their touchpad when they start the app with `./app.py run user`.
 
 ## Deactivate a symbol
+
 ### Background
+We assume that the user already created a symbol _umbrella-o_ and wants to
+deactivate it beacuse they no longer need that symbol but they don't want to
+delete it yet.
+
 ### Use case
+- Run `./app.py deactivate -s umbrella-o`.
+
 ### Result
+The _umbrella-o_ symbol is no longer recognisable by the app. No command will
+be triggered when the user draws this symbol.
 
 ## Delete a symbol
 ### Background
