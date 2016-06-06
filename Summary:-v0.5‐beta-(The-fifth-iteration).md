@@ -4,7 +4,7 @@
 
 ### Architecture (@[RjiukYagami])
 
-* Added the architecture views of are based on the "4 + 1 architecture" idea with the fourth view (called The _Physical rchitecture View_) omitted.
+* Added the architecture views of are based on the "4 + 1 architecture" idea.
  * _Logical View_
  * _Process View_
  * _Development View (subsystem decomposition)_
