@@ -1,3 +1,5 @@
+# REMEMBER ABOUT THE `import`/`export` use cases!
+
 # Diagram
 
 ![Diagram][diagram-png]
@@ -60,13 +62,17 @@ this symbols were deleted as well. The app relearns how to recognise the
 remaining symbols in order to boost accuracy and performance.
 
 ## Export settings
-**TODO**
+
+> **TODO**
+
 ### Background
 ### Use case
 ### Result
 
 ## Import settings
-**TODO**
+
+> **TODO**
+
 ### Background
 ### Use case
 ### Result
