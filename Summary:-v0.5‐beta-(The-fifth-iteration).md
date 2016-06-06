@@ -5,9 +5,9 @@
 ### Architecture (@[RjiukYagami])
 
 * Added the architecture views of are based on the "4 + 1 architecture" idea with the fourth view (called The _Physical rchitecture View_) omitted.
- * Logical View
- * Process View
- * Development View (subsystem decomposition)
+ * _Logical View_
+ * _Process View_
+ * _Development View (subsystem decomposition)_
 
 ### Update the vision document (@[0mp])
 Issues: [#181](../issues/181)
