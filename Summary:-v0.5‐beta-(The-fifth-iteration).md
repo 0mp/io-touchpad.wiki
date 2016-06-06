@@ -34,8 +34,10 @@ Issues: [#126](../issues/126)
 > **TODO**
 
 
-## Performance (@[0mp])
+## Performance 
 Issues: [#166](../issues/166), [#42](../issues/42)
+
+### Improve performance by eliminating the actively waiting while loops ([#42](../issues/42)) (@[0mp])
 
 The changes in the source code are available [here](https://github.com/0mp/io-touchpad/pull/182/files).
 
@@ -48,10 +50,14 @@ The changes in the source code are available [here](https://github.com/0mp/io-to
     - to wake up the application thread if it added a new point onto the queue.
 - The performance increased significantly; before this improvement the app took 100% of the CPU time and now it dropped down to 2%.
 
+### ([#166](../issues/166))
+
+> **TODO**
 
 ## Refactoring
 Issues: [#143](../issues/143), [#138](../issues/138)
 
+> **TODO**
 
 ## Tests
 Issues: [#167](../issues/167)
