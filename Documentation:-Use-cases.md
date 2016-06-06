@@ -60,11 +60,13 @@ this symbols were deleted as well. The app relearns how to recognise the
 remaining symbols in order to boost accuracy and performance.
 
 ## Export settings
+**TODO**
 ### Background
 ### Use case
 ### Result
 
 ## Import settings
+**TODO**
 ### Background
 ### Use case
 ### Result
