@@ -109,8 +109,19 @@ the Firefox browser.
 
 ## Redraw a symbol
 ### Background
+Assume that the user has already add a symol called _secret_ which looks like
+the letter _S_. The user wants to change the shape of this symbol to something
+like the letter _X_ without changing the command triggered by the _secret_
+symbol. The user will draw the new _X_-ish version of the _secret_ symbol
+_5_ times.
+
 ### Use case
+- Run `./app.py redraw secret 5`.
+
 ### Result
+The app will learn the new shape of the symbol. To trigger the
+_secret_ symbol's command the user has to draw the letter _X_ now instead of
+the letter _S_.
 
 ## Repeat a learning session for a symbol
 ### Background
