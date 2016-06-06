@@ -19,27 +19,61 @@ Assume that we have an inactive symbol called _umbrella-o_.
 ### Result
 Now our _umbrella-o_ is active 
 
-Add a symbol
+## Add a symbol
 
-Deactivate a symbol
+### Background
+### Use case
+### Result
 
-Delete a symbol
+## Deactivate a symbol
+### Background
+### Use case
+### Result
 
-Export settings
+## Delete a symbol
+### Background
+### Use case
+### Result
 
-Import settings
+## Export settings
+### Background
+### Use case
+### Result
 
-List all symbols
+## Import settings
+### Background
+### Use case
+### Result
 
-Modify a symbol's command
+## List all symbols
+### Background
+### Use case
+### Result
 
-Redraw a symbol
+## Modify a symbol's command
+### Background
+### Use case
+### Result
 
-Repeat a learning session for a symbol
+## Redraw a symbol
+### Background
+### Use case
+### Result
 
-Run with built-in symbols
+## Repeat a learning session for a symbol
+### Background
+### Use case
+### Result
 
-Run with user symbols
+## Run with built-in symbols
+### Background
+### Use case
+### Result
+
+## Run with user symbols
+### Background
+### Use case
+### Result
 
 
 # Resources
