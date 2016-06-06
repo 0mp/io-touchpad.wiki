@@ -2,7 +2,9 @@
 
 ## Documentation
 
-### Architecture 
+### Architecture (@[RjiukYagami])
+
+Issues: [#112](../issues/112)
 
 * Added the architecture views of are based on the "4 + 1 architecture" idea.
  * _Logical View_
@@ -81,3 +83,4 @@ Issues: [#165](../issues/165), [#177](../issues/177)
 # Extras
 
 [0mp]: https://github.com/0mp
+[RjiukYagami]: https://github.com/RjiukYagami
