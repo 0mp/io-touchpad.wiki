@@ -80,7 +80,7 @@ to refactor it.
 ## UX
 Issues: [#165](../issues/165), [#177](../issues/177)
 
-### ([#165](../issues/165)) (@[[michal7352]])
+### ([#165](../issues/165)) (@[michal7352])
 
 - Added suitable messages.
 
