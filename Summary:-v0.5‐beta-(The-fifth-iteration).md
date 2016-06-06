@@ -78,11 +78,11 @@ Didn't do it because we planned to first refactor Classifier, and I didn't manag
 to refactor it.
 
 
-## Refactoring
+## Refactoring (@[piotrekp1])
 Issues: [#143](../issues/143)
 
+Failed to complete.
 
-> **TODO**
 ## UX
 Issues: [#165](../issues/165), [#177](../issues/177)
 
