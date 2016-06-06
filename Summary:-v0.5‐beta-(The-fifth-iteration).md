@@ -2,10 +2,12 @@
 
 ## Documentation
 
-### Architecture
-Issues: [#112](../issues/112)
+### Architecture (@[RjiukYagami])
 
-> **TODO**
+- Added the architecture views of are based on the "4 + 1 architecture" idea with the fourth view (called The _Physical Architecture View_) omitted.
+- Logical View
+- Process View
+- Development View (subsystem decomposition)
 
 ### Update the vision document (@[0mp])
 Issues: [#181](../issues/181)
