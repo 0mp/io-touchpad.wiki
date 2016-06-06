@@ -61,12 +61,18 @@ Issues: [#143](../issues/143) (not finished)
 Split classifier functions into smaller functions, created tests for classifier
 
 ## Refactoring (@[piotrekp1])
-Issues: [#138](../issues/138)
-Changed the way we open files in classifier.
+Issues: [#138](../issues/138) 
+Changed the way we open files in classifier from 'open do close' to 'with open'.
+[#143](../issues/143) **TODO**
 
-### ([#166](../issues/166))
+Didn't refactor classifier, couldn't find a convenient way (or at least good enough
+to not be refactored week after) to refactor it.
 
-> **TODO**
+### ([#166](../issues/166)) (@[piotrekp1]) **TODO**
+
+Didn't do it because we planned to first refactor Classifier, and I didn't manage
+to refactor it.
+
 
 ## Refactoring
 Issues: [#143](../issues/143)
