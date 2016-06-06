@@ -1,7 +1,6 @@
 ### Logical View
 
-Module diagram: 
-https://drive.google.com/file/d/0B03MQjW6H32AbHNKTEw1MTlZc2M/view
+Module diagram: [Diagram_modules](https://drive.google.com/file/d/0B03MQjW6H32AR0dkT3hmcU5VX3c/view?usp=sharing)
 
 ### Proccess View
 
