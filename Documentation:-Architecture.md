@@ -1,6 +1,10 @@
+## Architecture 4 + 1
+
+Views of architecture are based on "4 + 1 architecture" idea, with omitted fourth view called "The Physical Architecture". 
+
 ### Logical View
 
-Module diagram: [Diagram_modules](https://drive.google.com/file/d/0B03MQjW6H32AR0dkT3hmcU5VX3c/view?usp=sharing)
+Module diagram: <br>[Diagram_modules](https://drive.google.com/file/d/0B03MQjW6H32AR0dkT3hmcU5VX3c/view?usp=sharing)
 
 ### Proccess View
 
