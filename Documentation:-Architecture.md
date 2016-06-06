@@ -1,22 +1,22 @@
 ## Architecture 4 + 1
 
-Views of architecture are based on "4 + 1 architecture" idea, with omitted fourth view called "The Physical Architecture". 
+The architecture views of are based on the "4 + 1 architecture" idea with the fourth view (called _The Physical Architecture View_) omitted.
 
 ### Logical View
-All main modules and connections between them. 
-<br>[Diagram_modules](https://drive.google.com/file/d/0B03MQjW6H32AR0dkT3hmcU5VX3c/view?usp=sharing)
+All main modules and connections between them.  
+[Diagram_modules](https://drive.google.com/file/d/0B03MQjW6H32AR0dkT3hmcU5VX3c/view?usp=sharing)
 
-### Proccess View
-Communication between threads.
-<br>[Diagram_concurrency](https://drive.google.com/file/d/0B03MQjW6H32ARFVCN3R3bWNsUTA/view?usp=sharing)
+### Process View
+Communication between threads.  
+[Diagram_concurrency](https://drive.google.com/file/d/0B03MQjW6H32ARFVCN3R3bWNsUTA/view?usp=sharing)
 
-Communication of whole program during usage.
-<br>[Diagram_communication](https://drive.google.com/file/d/0B03MQjW6H32ATXF1eTF5QTBoa0E/view?usp=sharing)
+Communication within the program.  
+[Diagram_communication](https://drive.google.com/file/d/0B03MQjW6H32ATXF1eTF5QTBoa0E/view?usp=sharing)
 
-### Development view (subsystem decomposition)
+### Development View (subsystem decomposition)
 
-Layer style diagram, where all modules can only depend on modules from layers before or equal to them.
-<br>[Diagram_dependencies](https://drive.google.com/file/d/0B03MQjW6H32AbFhmQmlJMFBLWEE/view?usp=sharing)
+A layer style diagram where all modules can only depend on modules from the same layer or the previous layers.  
+[Diagram_dependencies](https://drive.google.com/file/d/0B03MQjW6H32AbFhmQmlJMFBLWEE/view?usp=sharing)
 
 ## Resources
 
