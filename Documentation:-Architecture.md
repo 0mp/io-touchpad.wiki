@@ -4,7 +4,10 @@ The architecture views of are based on the "4 + 1 architecture" idea with the fo
 
 ## Logical View
 All main modules and connections between them.  
-[Diagram_modules](https://drive.google.com/file/d/0B03MQjW6H32AR0dkT3hmcU5VX3c/view?usp=sharing)
+
+![The logical view](http://i.imgur.com/sK4FQUP.png)
+
+[Link to the modules diagram](https://drive.google.com/file/d/0B03MQjW6H32AR0dkT3hmcU5VX3c/view?usp=sharing)
 
 ## Process View
 Communication between threads.  
