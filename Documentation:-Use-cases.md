@@ -93,8 +93,19 @@ umbrella-o	firefox	active
 
 ## Modify a symbol's command
 ### Background
+Assume that there is an active _umbrella-o_ symbol which command is `firefox`
+with no additional arguments. The user wants to change the command triggered
+by the symbol from `firefox` to `gedit` and add an additional argument so that
+their `~/.bashrc` file is opened when the `gedit` is launched by the app.
+Let's say that the user's username is _chalizard_ for the sake of the absolute
+path issues.
+
 ### Use case
+- Run `./app.py modify umbrella-o gedit '/home/chalizard/.bashrc'`.
+
 ### Result
+Now the _umbrella-o_ symbol open the user's `.bashrc` in gedit instead of
+the Firefox browser.
 
 ## Redraw a symbol
 ### Background
