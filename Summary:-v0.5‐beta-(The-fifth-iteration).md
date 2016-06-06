@@ -80,9 +80,9 @@ to refactor it.
 ## UX
 Issues: [#165](../issues/165), [#177](../issues/177)
 
-### ([#165](../issues/165))
+### ([#165](../issues/165)) (@[[michal7352]])
 
-> **TODO**
+- Added suitable messages.
 
 ### Improve the help message of the `redraw` subcommand ([#177](../issues/177)) (@[0mp])
 
