@@ -57,12 +57,14 @@ The changes in the source code are available [here](https://github.com/0mp/io-to
 - The performance increased significantly; before this improvement the app took 100% of the CPU time and now it dropped down to 2%.
 
 ## Tests (@[piotrekp1])
-Issues: [#143](../issues/143) (not finished)
+Issues: [#143](../issues/143) 
 Split classifier functions into smaller functions, created tests for classifier
 
 ## Refactoring (@[piotrekp1])
 Issues: [#138](../issues/138) 
 Changed the way we open files in classifier from 'open do close' to 'with open'.
+
+
 [#143](../issues/143) **TODO**
 
 Didn't refactor classifier, couldn't find a convenient way (or at least good enough
