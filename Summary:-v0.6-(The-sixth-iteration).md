@@ -1,0 +1,25 @@
+# Issues from within the scope of the sixth iteration
+
+## Documentation
+
+### Use cases (once again) ([#195])
+
+### Fix the architecture document ([#194])
+
+## Features
+
+### Allow the user to select their own symbols to call assigned commands ([#114])
+
+### Allow the user to define their own symbols type: enhancement ([#113])
+
+# Extras
+
+[#195]: ../issues/195
+[#194]: ../issues/194
+[#114]: ../issues/114
+[#113]: ../issues/113
+
+[0mp]: https://github.com/0mp
+[RjiukYagami]: https://github.com/RjiukYagami
+[michal7352]: https://github.com/michal7352
+[piotrekp1]: https://github.com/piotrekp1
