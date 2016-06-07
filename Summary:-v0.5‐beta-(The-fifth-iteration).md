@@ -39,6 +39,8 @@ Issues: [#126](../issues/126)
 
 Now, the user can export the current state of his/her settings (stored in files of classifier and databox) and import them anytime.
 
+**THIS FEATURE WASN'T MERGED ON TIME**
+
 
 ## Performance 
 Issues: [#166](../issues/166), [#42](../issues/42)
@@ -68,7 +70,6 @@ Issues: [#138](../issues/138), [#166](../issues/166), [#143](../issues/143)
 
 Changed the way we open files in classifier from 'open do close' to 'with open'.
 
-
 ### ([#143](../issues/143)) (@[piotrekp1])
 
 Didn't refactor classifier, couldn't find a convenient way (or at least good enough
@@ -85,6 +86,8 @@ Issues: [#165](../issues/165), [#177](../issues/177)
 ### ([#165](../issues/165)) (@[michal7352])
 
 - Added suitable messages.
+
+**THIS FEATURE WASN'T MERGED ON TIME**
 
 ### Improve the help message of the `redraw` subcommand ([#177](../issues/177)) (@[0mp])
 
