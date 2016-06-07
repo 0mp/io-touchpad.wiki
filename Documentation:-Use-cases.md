@@ -26,8 +26,8 @@ the name of the new symbol and the command they want to assign to the new symbol
 ## Run the app and launch Firefox
 - The user starts the app in the user mode (the app reacts to user's symbols).
 - The app starts listening on the touchpad.
-- The user draws a symbol which should launch Firefox.
-- The app launches Firefox.
+- The user draws a symbol which is known to the app.
+- The app recognizes the symbol and executes the related command.
 
 # Resources
 
