@@ -93,8 +93,6 @@ Issues: [#165](../issues/165), [#177](../issues/177)
 
 - I updated the description of the subcommand in the help message.
 
-# Extras
-
 [0mp]: https://github.com/0mp
 [RjiukYagami]: https://github.com/RjiukYagami
 [michal7352]: https://github.com/michal7352
