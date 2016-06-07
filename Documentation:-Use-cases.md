@@ -33,5 +33,4 @@ the name of the new symbol and the command they want to assign to the new symbol
 
 * http://alistair.cockburn.us/get/2465
 
-[diagram-png]: http://i.imgur.com/yDrPHyo.png
-[diagram-html]: https://drive.google.com/open?id=0B0bb02dRT_QcR3hRVVFkeXozQ2c
+[diagram-png]: http://i.imgur.com/aUzIjB4.png
