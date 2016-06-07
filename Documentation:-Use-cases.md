@@ -2,6 +2,8 @@
 
 ![Diagram][diagram-png]
 
+[The diagram can be edited on draw.io.](https://www.draw.io/#G0B0bb02dRT_QcR3hRVVFkeXozQ2c)
+
 # Use cases
 
 ## Add a symbol
