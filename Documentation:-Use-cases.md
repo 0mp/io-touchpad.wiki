@@ -4,7 +4,7 @@
 
 This diagram is also available in:
 - [the .pdf format][diagram-pdf];
-- [the .html format][diagram-html] which can be used to modify the diagram on [draw.io](draw.io).
+- [the .html format][diagram-html] which can be used to modify the diagram on [draw.io](http://www.draw.io).
 
 # Use cases
 
