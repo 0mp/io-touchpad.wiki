@@ -2,7 +2,9 @@
 
 ## Documentation
 
-### Use cases (once again) ([#195])
+### Use cases (once again) ([#195]) (@[0mp])
+
+- I fixed [the use cases](../Documentation:-Use-cases).
 
 ### Fix the architecture document ([#194])
 
