@@ -8,11 +8,17 @@
 
 ### Fix the architecture document ([#194])
 
+> **TODO**
+
 ## Features
 
 ### Allow the user to select their own symbols to call assigned commands ([#114])
 
-### Allow the user to define their own symbols type: enhancement ([#113])
+Finished in previous iterations.
+
+### Allow the user to define their own symbols ([#113])
+
+Finished in previous iterations.
 
 # Extras
 
