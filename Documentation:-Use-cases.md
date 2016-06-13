@@ -25,8 +25,8 @@ the name of the new symbol and the command they want to assign to the new symbol
 - The app loads the file.
 - The user can use the symbols from the file now.
 
-## Run the app and launch Firefox
-- The user starts the app in the user mode (the app reacts to user's symbols).
+## Run the app and execute the related command
+- The user starts the app in the user mode (the app reacts to the user's symbols).
 - The app starts listening on the touchpad.
 - The user draws a symbol which is known to the app.
 - The app recognizes the symbol and executes the related command.
