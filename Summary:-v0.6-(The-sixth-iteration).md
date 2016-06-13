@@ -11,6 +11,7 @@
 > **TODO**
 
 ## Features
+- Now, activating/deactivating of symbols takes place also in the classifier module (not only in databox), which causes that two similar symbols don't cover each other when one is activate and another is inactive.
 
 ### Allow the user to select their own symbols to call assigned commands ([#114])
 
