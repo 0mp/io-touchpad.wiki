@@ -6,9 +6,9 @@ The architecture views of are based on the "4 + 1 architecture" idea with the fo
 
 ### All main modules and connections between them.  
 
-![The logical view](http://i.imgur.com/sK4FQUP.png)
+![The logical view](http://i.imgur.com/HygStBK.png)
 
-[Link to the modules diagram.](https://drive.google.com/file/d/0B03MQjW6H32AR0dkT3hmcU5VX3c/view?usp=sharing)
+[Link to the modules diagram.](https://drive.google.com/file/d/0B2fqjqu7mFknanFXVzdwNzFYNHc/view?usp=sharing)
 
 ## Process View
 
