@@ -10,6 +10,12 @@ The architecture views of are based on the "4 + 1 architecture" idea with the fo
 
 [Link to the modules diagram.](https://drive.google.com/file/d/0B2fqjqu7mFknanFXVzdwNzFYNHc/view?usp=sharing)
 
+### A layer style diagram where all modules can only depend on modules from the same layer or the previous layers.
+
+![The dependencies diagram](http://i.imgur.com/vrwH1Bu.png)
+[Link to the dependencies diagram.](https://drive.google.com/file/d/0B03MQjW6H32AbFhmQmlJMFBLWEE/view?usp=sharing)
+
+
 ## Process View
 
 ### Communication between threads.
@@ -19,15 +25,8 @@ The architecture views of are based on the "4 + 1 architecture" idea with the fo
 
 ### Communication within the program.  
 
- ![The communication diagram](http://i.imgur.com/a4YoV27.png)
-[Link to the communication diagram.](https://drive.google.com/file/d/0B03MQjW6H32ATXF1eTF5QTBoa0E/view?usp=sharing)
-
-## Development View (subsystem decomposition)
-
-### A layer style diagram where all modules can only depend on modules from the same layer or the previous layers.
-
-![The dependencies diagram](http://i.imgur.com/vrwH1Bu.png)
-[Link to the dependencies diagram.](https://drive.google.com/file/d/0B03MQjW6H32AbFhmQmlJMFBLWEE/view?usp=sharing)
+ ![The communication diagram](http://i.imgur.com/bP0sWPl.png)
+[Link to the communication diagram.](https://drive.google.com/file/d/0B03MQjW6H32AQWd5eUJhNmF6dUU/view?usp=sharing)
 
 # Resources
 
