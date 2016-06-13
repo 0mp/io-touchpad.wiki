@@ -35,6 +35,7 @@ Finished in previous iterations.
 [#114]: ../issues/114
 [#113]: ../issues/113
 [#166]: ../issues/166
+[#121]: ../issues/121
 
 [0mp]: https://github.com/0mp
 [RjiukYagami]: https://github.com/RjiukYagami
