@@ -24,7 +24,7 @@ Finished in previous iterations.
 
 # Extras
 
-### Activating/deactivating symbols on the classifier level instead of the executor level (@[michal7352]) ([#166])
+### Activating/deactivating symbols on the classifier level (@[michal7352]) ([#166])
 - Now, activating/deactivating of symbols takes place also in the classifier module (not only in databox), which causes that two similar symbols don't cover each other when one is active and another is inactive.  
 
 [#195]: ../issues/195
