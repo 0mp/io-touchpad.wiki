@@ -6,9 +6,10 @@
 
 - I fixed [the use cases](../Documentation:-Use-cases).
 
-### Fix the architecture document ([#194])
+### Fix the architecture document ([#194]) (@[RjiukYagami])
 
-> **TODO**
+- New diagrams created with UML.
+- No ambiguity in names of external sources.
 
 ## Features
 
