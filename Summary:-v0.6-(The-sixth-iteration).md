@@ -27,7 +27,8 @@ Finished in previous iterations.
 ### Activating/deactivating symbols on the classifier level (@[michal7352]) ([#166])
 - Now, activating/deactivating of symbols takes place also in the classifier module (not only in databox), which causes that two similar symbols don't cover each other when one is active and another is inactive.  
 
-- Allow the user to choose the time program waits for continuing drawing unless he starts classifying. Enabled mode in which program starts classifying with the release of a finger. (@[piotrekp1]) ([#121])
+### Enable user to choose to the time program waits before classifying (@[piotrekp1]) ([#121])
+- Allow the user to choose the time program waits for continuing drawing unless he starts classifying. Enabled mode in which program starts classifying with the release of a finger. 
 
 [#195]: ../issues/195
 [#194]: ../issues/194
