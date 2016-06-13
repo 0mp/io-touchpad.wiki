@@ -4,7 +4,7 @@
 
 ### Use cases (once again) ([#195]) (@[0mp])
 
-- I fixed [the use cases](../Documentation:-Use-cases).
+- I fixed [the use cases](https://github.com/0mp/io-touchpad/wiki/Documentation:-Use-cases).
 
 ### Fix the architecture document ([#194]) (@[RjiukYagami])
 
