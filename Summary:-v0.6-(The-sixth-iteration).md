@@ -22,7 +22,7 @@ Finished in previous iterations.
 Finished in previous iterations.
 
 # Extras
-- Now, activating/deactivating of symbols takes place also in the classifier module (not only in databox), which causes that two similar symbols don't cover each other when one is active and another is inactive. (#166) (@michal7352)
+- Now, activating/deactivating of symbols takes place also in the classifier module (not only in databox), which causes that two similar symbols don't cover each other when one is active and another is inactive. ([#166]) (@[michal7352])
 
 [#195]: ../issues/195
 [#194]: ../issues/194
