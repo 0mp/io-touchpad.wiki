@@ -14,8 +14,8 @@ The architecture views of are based on the "4 + 1 architecture" idea with the fo
 
 ### Communication between threads.
 
- ![The concurrency diagram](http://i.imgur.com/O6ncd4k.png)
-[Link to the concurrency diagram.](https://drive.google.com/file/d/0B03MQjW6H32ARFVCN3R3bWNsUTA/view?usp=sharing)
+ ![The concurrency diagram](http://i.imgur.com/aYq9jiC.png)
+[Link to the concurrency diagram.](https://drive.google.com/file/d/0B2fqjqu7mFknOUNqbWJ5RklfbWs/view?usp=sharing)
 
 ### Communication within the program.  
 
