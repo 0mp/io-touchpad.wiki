@@ -13,7 +13,7 @@ The architecture views of are based on the "4 + 1 architecture" idea with the fo
 ### A layer style diagram where all modules can only depend on modules from the same layer or the previous layers.
 
 ![The dependencies diagram](http://i.imgur.com/vrwH1Bu.png)
-[Link to the dependencies diagram.](https://drive.google.com/file/d/0B03MQjW6H32AbFhmQmlJMFBLWEE/view?usp=sharing)
+[Link to the dependencies diagram.](https://drive.google.com/file/d/0B03MQjW6H32ATmx4RDlqSTBfeTg/view?usp=sharing)
 
 
 ## Process View
