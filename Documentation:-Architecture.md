@@ -8,7 +8,7 @@ The architecture views of are based on the "4 + 1 architecture" idea with the fo
 
 ![The logical view](http://i.imgur.com/HygStBK.png)
 
-[Link to the modules diagram.](https://drive.google.com/file/d/0B2fqjqu7mFknanFXVzdwNzFYNHc/view?usp=sharing)
+[Link to the modules diagram.](https://drive.google.com/file/d/0B2fqjqu7mFknOG9OOTl4eW1qMjQ/view?usp=sharing)
 
 ### A layer style diagram where all modules can only depend on modules from the same layer or the previous layers.
 
@@ -26,7 +26,7 @@ The architecture views of are based on the "4 + 1 architecture" idea with the fo
 ### Communication within the program.  
 
  ![The communication diagram](http://i.imgur.com/bP0sWPl.png)
-[Link to the communication diagram.]https://drive.google.com/file/d/0B03MQjW6H32ANWpodVVrbzlHVW8/view?usp=sharing)
+[Link to the communication diagram.](https://drive.google.com/file/d/0B03MQjW6H32ANWpodVVrbzlHVW8/view?usp=sharing)
 
 # Resources
 
