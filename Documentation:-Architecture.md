@@ -25,7 +25,7 @@ The architecture views of are based on the "4 + 1 architecture" idea with the fo
 
 ### Communication within the program.  
 
- ![The communication diagram](http://i.imgur.com/bP0sWPl.png)
+ ![The communication diagram](http://i.imgur.com/EaWOLR3.png)
 [Link to the communication diagram.](https://drive.google.com/file/d/0B03MQjW6H32ANWpodVVrbzlHVW8/view?usp=sharing)
 
 # Resources
